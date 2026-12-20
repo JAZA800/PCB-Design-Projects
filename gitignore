@@ -1,0 +1,32 @@
+# KiCad backups and autosave files
+*-backups/
+*.bak
+*.bck
+*-bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+_autosave-*
+*.tmp
+~*
+
+# KiCad lock files and caches
+*.lck
+fp-info-cache
+*-cache.lib
+*-cache.dcm
+*-rescue.lib
+*-rescue.dcm
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# Local window/layout settings (not needed by others)
+*.kicad_prl
+
+# Auto-generated netlists
+*.net
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
